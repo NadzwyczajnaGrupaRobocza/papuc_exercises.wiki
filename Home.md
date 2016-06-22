@@ -2,15 +2,15 @@ Welcome to the papuc_exercises wiki!
 
 Chapter 04
 
-| Exercise No. | Description | Asigned to |
-|--------------|-------------|------------|
-| 4.2 | Median | ALL |
-|4.3 | Total distance between cities | MB |
+| Exercise No. | Description | Asigned to | IB | MB | LM |
+|--------------|-------------|------------|:---:|:---:|:---:|
+| 4.2 | Median | ALL |X|X|X|
+|4.3 | Total distance between cities | MB | | X | |
 | 4.4 | Number guessing game | NONE |
-| 4.5 | Simple calculator | ALL |
+| 4.5 | Simple calculator | ALL | X |  | X |
 | 4.6 | int-to-string converter | NONE |
 | 4.7 | modify 4.5 using 4.6 | TBD |
-| 4.8 | Grains on chessboard | ALL |
+| 4.8 | Grains on chessboard | ALL | | | |
 | 4.9 | Grains on chessboard revisited | NONE |
 | 4.10 | Rock, Paper, Scissors | ALL |
 | 4.11 | Primes from [2 .. 100] | LM |
