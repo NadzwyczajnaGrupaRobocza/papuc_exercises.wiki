@@ -4,6 +4,7 @@ Chapter 04
 
 | Exercise No. | Description | Asigned to |
 |--------------|-------------|------------|
+| 4.2 | Median | ALL |
 |4.3 | Total distance between cities | MB |
 | 4.4 | Number guessing game | NONE |
 | 4.5 | Simple calculator | ALL |
