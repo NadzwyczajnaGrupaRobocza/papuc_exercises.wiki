@@ -6,7 +6,7 @@
 | 4.5 | Simple calculator | ALL | X |  | X |
 | 4.6 | int-to-string converter | - |
 | 4.7 | modify 4.5 using 4.6 | - |
-| 4.8 | Grains on chessboard | ALL | | | |
+| 4.8 | Grains on chessboard | ALL | | X | |
 | 4.9 | Grains on chessboard revisited | - |
 | 4.10 | Rock, Paper, Scissors | ALL |
 | 4.11 | Primes from [2 .. 100] | LM |
