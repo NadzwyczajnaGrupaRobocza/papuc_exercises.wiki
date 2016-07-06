@@ -1,15 +1,11 @@
 | Exercise No. | Description | Asigned to | IB | MB | LM |
 |--------------|-------------|------------|:---:|:---:|:---:|
-| 2 | Celsius-to-Kevin | TBD |
-| 3 | extend 2 - check for absolute zero | TBD |
-| 4 | extend 2 - different error handling | TBD |
-| 5 | extend 2 - inverse conversion | TBD |
-| 6 | Celsius-to-Fahrenheit | TBD |
-| 7 | Quadratic eq with error on no real roots | TBD |
-| 8 | Sum of sequence | TBD |
-| 9 | extend 8 - error on non-int | TBD |
+| 2-6 | Celsius-Kevin-Fahrenheit | MB |
+| 7 | Quadratic eq with error on no real roots | IB |
+| 8 | Sum of sequence | NONE |
+| 9 | extend 8 - error on non-int | NONE |
 | 10 | extend 8 - use double | TBD |
-| 11 | Fibbonachi - first N | TBD |
-| 12 | "Bulls and cows" | TBD |
-| 13 | extend 12 - replay without restart | TBD |
-| 14 | Read in (weekday, int) pairs | TBD |
+| 11 | Fibbonachi - first N | LM |
+| 12 | "Bulls and cows" | ALL |
+| 13 | extend 12 - replay without restart | ALL |
+| 14 | Read in (weekday, int) pairs | NONE |
