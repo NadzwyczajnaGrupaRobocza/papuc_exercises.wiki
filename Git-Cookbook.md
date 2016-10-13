@@ -16,7 +16,13 @@ git fetch upstream
 ``` bash
 git reset --hard upstream/master
 ```
-- checkout your save branch
-``` bash 
+- rebase your branch on top of master
+``` bash
 git checkout <save-branch-name>
+git rebase master
+```
+- fast-forward merge your save branch to master
+``` bash
+git checkout master
+git merge --ff-only <save-branch-name>
 ```
