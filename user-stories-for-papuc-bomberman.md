@@ -38,6 +38,7 @@ Brain storming for bisness objects and bisness logic.
 * Keyboard 
 * collision between static and dynamic object
 * collision between dynamic and dynamic object
+* game rules
 
 Step 3:
 Domain model diagram:
