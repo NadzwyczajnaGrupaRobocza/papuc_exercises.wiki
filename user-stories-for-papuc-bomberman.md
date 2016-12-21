@@ -39,7 +39,8 @@ Brain storming for bisness objects and bisness logic.
 * collision between static and dynamic object
 * collision between dynamic and dynamic object
 
-
+Step 3:
+Domain model diagram:
 
 
 
