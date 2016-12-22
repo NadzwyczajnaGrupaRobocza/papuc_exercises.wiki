@@ -11,7 +11,7 @@ User stories:
 9. As player I want to player with human opponent.(version 2.0)
 
 Step 1:
-Brain storming for bisness objects and bisness logic.
+Brain storming for business objects and business logic.
 
 * bomberman
 * bomb
