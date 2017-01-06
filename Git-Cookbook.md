@@ -30,3 +30,7 @@ git merge --ff-only <save-branch-name>
 ``` bash
 git push -f origin master
 ```
+
+# Git info
+## rebase vs merge
+https://www.atlassian.com/git/tutorials/merging-vs-rebasing/the-golden-rule-of-rebasing
