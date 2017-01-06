@@ -6,7 +6,8 @@ User stories:
 
 # 2 As player I want my bombs to place bombs that explode.
 ## 2.1 As player I want a bomb object to appear on map at my current position when proper key is pressed
-## 2.2 As bomb I want to explode when my timer expires 
+## 2.2 As player I want my bomb to explode when its timer expires
+## 2.3 As player I want explosions of my bombs to last a predefined time interval
 
 # 3 As player I want my bomberman to detect collision with walls other game entities.
 
