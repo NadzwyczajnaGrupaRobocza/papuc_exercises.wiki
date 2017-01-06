@@ -10,6 +10,8 @@ User stories:
 ## 2.3 As player I want explosions of my bombs to last a predefined time interval
 
 # 3 As player I want my bomberman to detect collision with walls other game entities.
+## 3.1 As system I want PhysicsEngine to be initialized and all required objects to register with it
+## 3.2 As player I want PhysicsEngine detect colisions of Bomberman with other entities
 
 # 4 As player I want to have AI opponents.
 ## 4.1 As player I want to be able to see Monsters
