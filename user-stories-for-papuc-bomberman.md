@@ -1,7 +1,7 @@
 User stories:
 
 1. As player I want my bomberman to move and animate.
-2. As player I want my bombs to expoled.
+2. As player I want my bombs to explode.
 3. As player I want my bomberman to detect collision with walls and CPU players and bombs.
 4. As player I want to have AI opponents.
 5. As player I want have indestructible walls and destructible walls.
