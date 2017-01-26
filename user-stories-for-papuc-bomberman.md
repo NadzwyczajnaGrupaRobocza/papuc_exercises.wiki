@@ -1,5 +1,9 @@
 User stories:
 
+***
+Version 1.0
+***
+
 # 1 As player I want my bomberman to move.
 ## 1.1 As player I want to be able to see a board with Bomberman, grass and other stuff
 ## 1.2 As player I want to be able to move Bomberman by keyboard input
@@ -12,6 +16,10 @@ User stories:
 # 3 As player I want my bomberman to detect collision with walls other game entities.
 ## 3.1 As system I want PhysicsEngine to be initialized and all required objects to register with it
 ## 3.2 As player I want PhysicsEngine to detect colisions of Bomberman with other entities
+
+***
+Version 1.0 ends
+***
 
 # 4 As player I want to have AI opponents.
 ## 4.1 As player I want to be able to see Monsters
