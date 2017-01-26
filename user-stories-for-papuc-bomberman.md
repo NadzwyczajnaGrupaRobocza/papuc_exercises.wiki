@@ -4,7 +4,7 @@ User stories:
 ## 1.1 As player I want to be able to see a board with Bomberman, grass and other stuff
 ## 1.2 As player I want to be able to move Bomberman by keyboard input
 
-# 2 As player I want my bombs to place bombs that explode.
+# 2 As player I want to place bombs that explode.
 ## 2.1 As player I want a bomb object to appear on map at my current position when proper key is pressed
 ## 2.2 As player I want my bomb to explode when its timer expires
 ## 2.3 As player I want explosions of my bombs to last a predefined time interval
